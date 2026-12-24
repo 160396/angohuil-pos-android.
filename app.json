@@ -2,12 +2,12 @@
   "expo": {
     "name": "Angohuil POS",
     "slug": "angohuil-pos-android",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "android": {
       "package": "ao.angohuil.pos",
-      "versionCode": 1,
+      "versionCode": 2,
       "permissions": [
         "INTERNET"
       ]
@@ -16,7 +16,10 @@
       "react-native-webview"
     ],
     "extra": {
-      "posUrl": "https://angohuil-pos.manuelmarquesedgar644.workers.dev"
+      "posUrl": "https://angohuil-pos.manuelmarquesedgar644.workers.dev",
+      "eas": {
+        "projectId": "1e4fafce-9e21-43fc-9de5-865f6077b4c3"
+      }
     }
   }
 }
