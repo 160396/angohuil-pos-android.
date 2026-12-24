@@ -12,9 +12,6 @@
         "INTERNET"
       ]
     },
-    "plugins": [
-      "react-native-webview"
-    ],
     "extra": {
       "posUrl": "https://angohuil-pos.manuelmarquesedgar644.workers.dev",
       "eas": {
