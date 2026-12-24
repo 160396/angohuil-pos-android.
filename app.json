@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Angohuil POS",
-    "slug": "angohuil-pos-android",
+    "slug": "angohuil-pos",
     "version": "1.0.1",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
