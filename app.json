@@ -1,19 +1,17 @@
 {
   "expo": {
-    "name": "Angohuil POS",
+    "name": "Angohuil POS TESTE",
     "slug": "angohuil-pos",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "android": {
-      "package": "ao.angohuil.pos",
-      "versionCode": 2,
-      "permissions": [
-        "INTERNET"
-      ]
+      "package": "ao.angohuil.pos.staging",
+      "versionCode": 3,
+      "permissions": ["INTERNET"]
     },
     "extra": {
-      "posUrl": "https://angohuil-pos.manuelmarquesedgar644.workers.dev",
+      "posUrl": "https://angohuil-pos-staging.manuelmarquesedgar644.workers.dev",
       "eas": {
         "projectId": "1e4fafce-9e21-43fc-9de5-865f6077b4c3"
       }
