@@ -3,7 +3,7 @@ import { BackHandler, Platform, SafeAreaView, StatusBar, View, Text, TouchableOp
 import { WebView } from 'react-native-webview';
 import { StatusBar as ExpoStatusBar } from 'expo-status-bar';
 
-const POS_URL = 'https://angohuil-pos.manuelmarquesedgar644.workers.dev';
+const POS_URL = 'https://angohuil-pos-staging.manuelmarquesedgar644.workers.dev';
 
 export default function App() {
   const [canGoBack, setCanGoBack] = useState(false);
@@ -21,8 +21,8 @@ export default function App() {
     <SafeAreaView style={styles.root}>
       <ExpoStatusBar style="light" backgroundColor="#111827" />
       <View style={styles.header}>
-        <Text style={styles.brand}>ANGOHUIL POS</Text>
-        <Text style={styles.subtitle}>Vendas • Stock • Devoluções</Text>
+        <Text style={styles.brand}>ANGOHUIL POS — TESTE</Text>
+        <Text style={styles.subtitle}>Ambiente de testes • Não usar para vendas reais</Text>
       </View>
       <WebView
         ref={setWebview}
