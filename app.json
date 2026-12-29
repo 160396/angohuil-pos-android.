@@ -2,12 +2,12 @@
   "expo": {
     "name": "Angohuil POS",
     "slug": "angohuil-pos",
-    "version": "1.0.4",
+    "version": "1.0.5",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "android": {
       "package": "ao.angohuil.pos",
-      "versionCode": 5,
+      "versionCode": 6,
       "permissions": [
         "INTERNET"
       ]
